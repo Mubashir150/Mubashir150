@@ -66,4 +66,4 @@ Currently, I'm expanding my knowledge in Cloud Computing, specifically **AWS**, 
 If you’re hiring for a remote dev role, looking for freelance collaboration, or just want to talk tech:
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mubashir-ijaz-9834492bb)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=Google-Chrome&logoColor=white)]([https://YOUR_PORTFOLIO_LINK_HERE](https://journey-crafted-show.vercel.app/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=Google-Chrome&logoColor=white)]([https://journey-crafted-show.vercel.app])
