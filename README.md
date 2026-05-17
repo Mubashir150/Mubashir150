@@ -14,7 +14,7 @@ Currently, I'm expanding my knowledge in Cloud Computing, specifically **AWS**, 
 - ☁️ Actively exploring **AWS** architecture and cloud deployment strategies.
 - 🎨 Interested in UI/UX design, blending clean aesthetics with seamless functionality.
 - 🌍 Long-term goal: Working abroad and collaborating with diverse, innovative tech teams.
-- 📫 How to reach me: **[Add your email here]**
+- 📫 How to reach me: mubashirijaz10@gmail.com
 
 ---
 
