@@ -52,14 +52,7 @@ Currently, I'm expanding my knowledge in Cloud Computing, specifically **AWS**, 
 
 ---
 
-### 📊 GitHub Stats
 
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mubashir150&show_icons=true&theme=radical" alt="Your GitHub Stats" />
-</p>
-
----
 
 ### 🤝 Let's Connect!
 
